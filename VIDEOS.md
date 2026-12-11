@@ -104,7 +104,7 @@ La web ayuda además en dos cosas: se conecta a GitHub nada más abrirse (`preco
 
 ## Bloque 3  (id 4)
 
-- **Origen:** Release `Grabaciones` (v1.0). 15 videos subidos el 2026-11-19 y 1 el 2026-11-24 (copias en `webs/video/`).
+- **Origen:** Release `Grabaciones` (v1.0). 15 videos subidos el 2026-11-19, 1 el 2026-11-24 y 6 el 2026-12-11 (copias en `webs/video/`).
 - **Estado:** abierto.
 
 | Orden | Título en la web | Archivo (release) | Duración | Tamaño | Alta |
@@ -125,8 +125,14 @@ La web ayuda además en dos cosas: se conecta a GitHub nada más abrirse (`preco
 | 14 | Heroes of arroz caldosio | `Heroes_of_arroz_caldosio.mp4` | 1:34:35 | 616 MB | 2026-11-19 |
 | 15 | Repaso intenso | `Repaso_intenso.mp4` | 55:33 | 232 MB | 2026-11-19 |
 | 16 | Mix-blend-mode, corner-shape y paint-order | `Mix-blend-mode-corner-shape-paint-order.mp4` | 1:21:39 | 322 MB | 2026-11-24 |
+| 17 | Position, parte 1 | `position1.mp4` | 1:39:41 | 441 MB | 2026-12-11 |
+| 18 | Position, parte 2 | `position2.mp4` | 1:02:56 | 328 MB | 2026-12-11 |
+| 19 | Position, parte 3 | `position3.mp4` | 57:16 | 214 MB | 2026-12-11 |
+| 20 | Selectores | `Selectores.mp4` | 1:17:53 | 290 MB | 2026-12-11 |
+| 21 | Recursos | `Recursos.mp4` | 44:37 | 201 MB | 2026-12-11 |
+| 22 | Ristorante Mexicano | `Ristorante_Mexicano.mp4` | 1:34:48 | 515 MB | 2026-12-11 |
 
-> Orden por temas (popover y vídeo, transiciones, transform, proyecto Panoplia, recorte, Heroes y repaso), confirmado por Igor el 2026-11-19. El 16 (mix-blend-mode, corner-shape y paint-order) va al Bloque 3 por indicación de Igor (2026-11-24), al final.
+> Orden por temas (popover y vídeo, transiciones, transform, proyecto Panoplia, recorte, Heroes y repaso), confirmado por Igor el 2026-11-19. El 16 (mix-blend-mode, corner-shape y paint-order) va al Bloque 3 por indicación de Igor (2026-11-24), al final. Los 17-22 (position 1-3, selectores, recursos y Ristorante Mexicano) van al Bloque 3 por indicación de Igor (2026-12-11), al final; orden propuesto por Claude (position seguidos, el proyecto al final), pendiente de que Igor lo confirme.
 
 ---
 
@@ -145,3 +151,4 @@ La web ayuda además en dos cosas: se conecta a GitHub nada más abrirse (`preco
 | 2026-11-19 | Creado «Bloque 2» (id 3) con 16 videos, ya pasados por `faststart.py`. Flujo simplificado: Igor sube los videos tal cual y Claude los prepara. |
 | 2026-11-19 | Formularios pasa a mostrarse entre el Bloque 1 y el Bloque 2. Corrección Pokédex movida del Bloque 1 al Bloque 2. Creado «Bloque 3» (id 4) con 15 videos, pasados por `faststart.py`. |
 | 2026-11-24 | Bloque 3: añadido «Mix-blend-mode, corner-shape y paint-order» (1:21:39), pasado por `faststart.py`. |
+| 2026-12-11 | Bloque 3: añadidos «Position, parte 1, 2 y 3», «Selectores», «Recursos» y «Ristorante Mexicano» (7 h 17 min en total), pasados por `faststart.py` y sustituidos en la release con el mismo nombre. Total: 48 videos. |
