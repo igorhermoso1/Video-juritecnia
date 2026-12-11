@@ -132,7 +132,7 @@ La web ayuda además en dos cosas: se conecta a GitHub nada más abrirse (`preco
 | 21 | Recursos | `Recursos.mp4` | 44:37 | 201 MB | 2026-12-11 |
 | 22 | Ristorante Mexicano | `Ristorante_Mexicano.mp4` | 1:34:48 | 515 MB | 2026-12-11 |
 
-> Orden por temas (popover y vídeo, transiciones, transform, proyecto Panoplia, recorte, Heroes y repaso), confirmado por Igor el 2026-11-19. El 16 (mix-blend-mode, corner-shape y paint-order) va al Bloque 3 por indicación de Igor (2026-11-24), al final. Los 17-22 (position 1-3, selectores, recursos y Ristorante Mexicano) van al Bloque 3 por indicación de Igor (2026-12-11), al final; orden propuesto por Claude (position seguidos, el proyecto al final), pendiente de que Igor lo confirme.
+> Orden por temas (popover y vídeo, transiciones, transform, proyecto Panoplia, recorte, Heroes y repaso), confirmado por Igor el 2026-11-19. El 16 (mix-blend-mode, corner-shape y paint-order) va al Bloque 3 por indicación de Igor (2026-11-24), al final. Los 17-22 (position 1-3, selectores, recursos y Ristorante Mexicano) van al Bloque 3 por indicación de Igor (2026-12-11), al final; orden (position seguidos, el proyecto al final) confirmado por Igor el 2026-12-11.
 
 ---
 
